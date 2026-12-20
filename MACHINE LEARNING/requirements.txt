@@ -1,0 +1,5 @@
+ipkykernel
+scikit-learn
+numpy
+pandas
+bs4
